@@ -1,0 +1,4 @@
+language: Piedmontese
+source: created using custom scripts and [aosp-dictionary-tools](https://github.com/remi0s/aosp-dictionary-tools), using word lists from https://piemunteis.it,
+license: source lists under [CC BY-NC-ND 3.0 IT](http://creativecommons.org/licenses/by-nc-nd/3.0/it/)
+
