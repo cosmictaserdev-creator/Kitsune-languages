@@ -18,8 +18,12 @@ jobs:
           git init "$src"
           git -C "$src" remote add origin https://codeberg.org/Helium314/aosp-dictionaries.git
           git -C "$src" fetch --depth=1 --filter=blob:none origin ff0cd52be8d9530200fefe8b296c53d4f662091e
-          git -C "$src" ls-tree -r FETCH_HEAD dictionaries emoji_cldr_signal_dictionaries wordlists emoji_cldr_signal_wordlists | awk '/\.(dict|source)$/ {print $3}' | git -C "$src" fetch --stdin --no-write-fetch-head --no-tags origin
-          git -C "$src" checkout FETCH_HEAD -- dictionaries emoji_cldr_signal_dictionaries 'wordlists/*.source' 'emoji_cldr_signal_wordlists/*.source' README.md
+          git -C "$src" rev-parse FETCH_HEAD > "$RUNNER_TEMP/revision"
+          git -C "$src" ls-tree -r FETCH_HEAD dictionaries emoji_cldr_signal_dictionaries wordlists emoji_cldr_signal_wordlists | awk '/\.(dict|source)$/ {print $3}' | split -l 12 - "$RUNNER_TEMP/block-"
+          for block in "$RUNNER_TEMP"/block-*; do
+            git -C "$src" fetch --stdin --no-write-fetch-head --no-tags origin < "$block" || git -C "$src" fetch --stdin --no-write-fetch-head --no-tags origin < "$block"
+          done
+          git -C "$src" checkout "$(cat "$RUNNER_TEMP/revision")" -- dictionaries emoji_cldr_signal_dictionaries 'wordlists/*.source' 'emoji_cldr_signal_wordlists/*.source' README.md
           cp -R "$src"/{dictionaries,emoji_cldr_signal_dictionaries,wordlists,emoji_cldr_signal_wordlists} .
           cp "$src"/README.md DICTIONARIES.md
       - name: Index language assets
