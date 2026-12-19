@@ -1,0 +1,609 @@
+{
+  "af": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "ak": [
+    {
+      "MAIN": "akan"
+    }
+  ],
+  "ar": [
+    {
+      "MAIN": "arabic",
+      "SYMBOLS": "symbols_arabic"
+    },
+    {
+      "MAIN": "arabic_pc",
+      "SYMBOLS": "symbols_arabic"
+    },
+    {
+      "MAIN": "arabic_hijai",
+      "SYMBOLS": "symbols_arabic"
+    }
+  ],
+  "az-AZ": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "be-BY": [
+    {
+      "MAIN": "belarusian"
+    }
+  ],
+  "bem": [
+    {
+      "MAIN": "bemba"
+    }
+  ],
+  "bg": [
+    {
+      "MAIN": "bulgarian"
+    },
+    {
+      "MAIN": "bulgarian_bds"
+    },
+    {
+      "MAIN": "bulgarian_bekl"
+    }
+  ],
+  "bn-BD": [
+    {
+      "MAIN": "bengali_unijoy"
+    },
+    {
+      "MAIN": "bengali_akkhor"
+    },
+    {
+      "MAIN": "bengali_probhat"
+    },
+    {
+      "FUNCTIONAL": "functional_keys_khipro",
+      "MAIN": "qwerty"
+    }
+  ],
+  "bn-IN": [
+    {
+      "MAIN": "bengali_inscript"
+    },
+    {
+      "MAIN": "bengali_baishakhi"
+    }
+  ],
+  "ca": [
+    {
+      "MAIN": "qwerty+"
+    }
+  ],
+  "ckb": [
+    {
+      "MAIN": "central_kurdish",
+      "SYMBOLS": "symbols_arabic"
+    }
+  ],
+  "cs": [
+    {
+      "MAIN": "qwertz"
+    }
+  ],
+  "cv": [
+    {
+      "MAIN": "chuvash"
+    }
+  ],
+  "da": [
+    {
+      "MAIN": "qwerty+"
+    }
+  ],
+  "dag": [
+    {
+      "MAIN": "dagbani"
+    }
+  ],
+  "de": [
+    {
+      "MAIN": "qwertz"
+    }
+  ],
+  "de-CH": [
+    {
+      "MAIN": "qwertz+"
+    }
+  ],
+  "de-DE": [
+    {
+      "MAIN": "qwertz+"
+    }
+  ],
+  "dru": [
+    {
+      "MAIN": "dargwa_urakhi"
+    }
+  ],
+  "ee": [
+    {
+      "MAIN": "ewe"
+    }
+  ],
+  "el": [
+    {
+      "MAIN": "greek"
+    }
+  ],
+  "en-AU": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "en-CA": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "en-GB": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "en-IN": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "en-US": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "eo": [
+    {
+      "MAIN": "esperanto"
+    }
+  ],
+  "es": [
+    {
+      "MAIN": "qwerty+"
+    }
+  ],
+  "es-419": [
+    {
+      "MAIN": "qwerty+"
+    }
+  ],
+  "es-US": [
+    {
+      "MAIN": "qwerty+"
+    }
+  ],
+  "et-EE": [
+    {
+      "MAIN": "qwerty+"
+    }
+  ],
+  "eu-ES": [
+    {
+      "MAIN": "qwerty+"
+    }
+  ],
+  "fa": [
+    {
+      "MAIN": "farsi",
+      "SYMBOLS": "symbols_arabic"
+    }
+  ],
+  "fi": [
+    {
+      "MAIN": "qwerty+"
+    }
+  ],
+  "fr": [
+    {
+      "MAIN": "azerty"
+    }
+  ],
+  "fr-CA": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "fr-CH": [
+    {
+      "MAIN": "qwertz+"
+    }
+  ],
+  "gaa": [
+    {
+      "MAIN": "ga"
+    }
+  ],
+  "gl-ES": [
+    {
+      "MAIN": "qwerty+"
+    }
+  ],
+  "gu": [
+    {
+      "MAIN": "gujarati"
+    }
+  ],
+  "ha": [
+    {
+      "MAIN": "hausa"
+    }
+  ],
+  "he": [
+    {
+      "MAIN": "hebrew"
+    },
+    {
+      "MAIN": "hebrew_1452_2"
+    }
+  ],
+  "hi": [
+    {
+      "MAIN": "hindi"
+    },
+    {
+      "MAIN": "hindi_compact"
+    },
+    {
+      "MAIN": "hindi_phonetic"
+    }
+  ],
+  "hi-Latn": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "hr": [
+    {
+      "MAIN": "qwertz"
+    }
+  ],
+  "hu": [
+    {
+      "MAIN": "qwertz"
+    },
+    {
+      "MAIN": "hungarian_extended_qwertz"
+    }
+  ],
+  "hy-AM": [
+    {
+      "MAIN": "armenian_phonetic"
+    }
+  ],
+  "id": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "ig": [
+    {
+      "MAIN": "igbo"
+    }
+  ],
+  "is": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "it": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "it-CH": [
+    {
+      "MAIN": "qwertz+"
+    }
+  ],
+  "ka-GE": [
+    {
+      "MAIN": "georgian"
+    }
+  ],
+  "kab": [
+    {
+      "MAIN": "kabyle"
+    }
+  ],
+  "ki": [
+    {
+      "MAIN": "kikuyu"
+    }
+  ],
+  "kk": [
+    {
+      "MAIN": "russian"
+    }
+  ],
+  "km-KH": [
+    {
+      "MAIN": "khmer"
+    }
+  ],
+  "kn-IN": [
+    {
+      "MAIN": "kannada"
+    },
+    {
+      "MAIN": "kannada_extended"
+    }
+  ],
+  "ko": [
+    {
+      "MAIN": "korean"
+    },
+    {
+      "MAIN": "korean_phonetic"
+    },
+    {
+      "MAIN": "korean_sebeolsik_390"
+    },
+    {
+      "MAIN": "korean_sebeolsik_final"
+    }
+  ],
+  "ky": [
+    {
+      "MAIN": "russian"
+    }
+  ],
+  "la": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "lb": [
+    {
+      "MAIN": "qwertz"
+    }
+  ],
+  "lg": [
+    {
+      "MAIN": "luganda"
+    }
+  ],
+  "ln": [
+    {
+      "MAIN": "lingala"
+    }
+  ],
+  "lo-LA": [
+    {
+      "MAIN": "lao"
+    }
+  ],
+  "lt": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "lv": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "mhr": [
+    {
+      "MAIN": "mari"
+    }
+  ],
+  "mk": [
+    {
+      "MAIN": "macedonian"
+    }
+  ],
+  "ml-IN": [
+    {
+      "MAIN": "malayalam"
+    }
+  ],
+  "mn-MN": [
+    {
+      "MAIN": "mongolian"
+    }
+  ],
+  "mns": [
+    {
+      "MAIN": "mansi_north"
+    }
+  ],
+  "mr-IN": [
+    {
+      "MAIN": "marathi"
+    }
+  ],
+  "ms-MY": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "mwl": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "my": [
+    {
+      "MAIN": "myanmar_g"
+    }
+  ],
+  "nb": [
+    {
+      "MAIN": "qwerty+"
+    }
+  ],
+  "ne-NP": [
+    {
+      "MAIN": "nepali_romanized"
+    },
+    {
+      "MAIN": "nepali_traditional"
+    }
+  ],
+  "nl": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "nl-BE": [
+    {
+      "MAIN": "azerty"
+    }
+  ],
+  "pl": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "pms": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "pt-BR": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "pt-PT": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "ro": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "ru": [
+    {
+      "MAIN": "russian"
+    },
+    {
+      "MAIN": "russian_extended"
+    },
+    {
+      "MAIN": "russian_student"
+    }
+  ],
+  "si-LK": [
+    {
+      "MAIN": "sinhala"
+    }
+  ],
+  "sk": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "sl": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "sr": [
+    {
+      "MAIN": "serbian"
+    }
+  ],
+  "sr-Latn": [
+    {
+      "MAIN": "qwertz+"
+    }
+  ],
+  "st": [
+    {
+      "MAIN": "sesotho"
+    }
+  ],
+  "sv": [
+    {
+      "MAIN": "qwerty+"
+    }
+  ],
+  "sw": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "ta-IN": [
+    {
+      "MAIN": "tamil"
+    }
+  ],
+  "ta-SG": [
+    {
+      "MAIN": "tamil"
+    }
+  ],
+  "te-IN": [
+    {
+      "MAIN": "telugu"
+    }
+  ],
+  "th": [
+    {
+      "MAIN": "thai"
+    }
+  ],
+  "tl": [
+    {
+      "MAIN": "qwerty+"
+    }
+  ],
+  "tr": [
+    {
+      "MAIN": "turkish"
+    }
+  ],
+  "uk": [
+    {
+      "MAIN": "ukrainian"
+    },
+    {
+      "MAIN": "ukrainian_extended"
+    }
+  ],
+  "ur-PK": [
+    {
+      "MAIN": "urdu",
+      "SYMBOLS": "symbols_arabic"
+    }
+  ],
+  "uz-UZ": [
+    {
+      "MAIN": "uzbek"
+    }
+  ],
+  "vi": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "xdq": [
+    {
+      "MAIN": "kaitag"
+    }
+  ],
+  "yo": [
+    {
+      "MAIN": "yoruba"
+    }
+  ],
+  "zu": [
+    {
+      "MAIN": "qwerty"
+    }
+  ],
+  "zz": [
+    {
+      "MAIN": "qwerty"
+    }
+  ]
+}
